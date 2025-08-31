@@ -1,0 +1,15 @@
+# متطلبات محلل الملفات المقررة في Windows
+# Windows Read-Only File Analyzer Requirements
+
+# المكتبات الأساسية (مدمجة مع Python)
+# tkinter - واجهة المستخدم الرسومية
+# os - عمليات نظام التشغيل
+# platform - معلومات النظام
+# json - معالجة البيانات
+# datetime - التواريخ والأوقات
+# pathlib - معالجة المسارات
+# threading - الخيوط المتعددة
+# queue - قوائم الانتظار
+
+# لا توجد مكتبات خارجية مطلوبة
+# All required libraries are built-in with Python
